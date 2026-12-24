@@ -1,16 +1,76 @@
-## Hi there 👋
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:050811,50:4F46E5,100:38BDF8&height=210&section=header&text=Komil%20%7C%20Web%20Developer&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=StudentCompass%20UZ%20%E2%80%A2%20HTML%20%E2%80%A2%20CSS%20%E2%80%A2%20React%20%E2%80%A2%20Node.js&descAlignY=60" width="100%" />
+</div>
 
-<!--
-**komil011/komil011** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<p align="center">
+  <a href="https://studentcompassuz.vercel.app">
+    <img src="https://img.shields.io/badge/🌐_Saytim-studentcompassuz.vercel.app-F5C451?style=for-the-badge" />
+  </a>
+  <a href="https://t.me/okenteacher">
+    <img src="https://img.shields.io/badge/Telegram-@okenteacher-24A1DE?style=for-the-badge&logo=telegram&logoColor=white" />
+  </a>
+  <a href="https://www.instagram.com/studentcompass.uz/">
+    <img src="https://img.shields.io/badge/Instagram-@studentcompass.uz-E4405F?style=for-the-badge&logo=instagram&logoColor=white" />
+  </a>
+</p>
 
-Here are some ideas to get you started:
+<img align="right" width="320" src="https://raw.githubusercontent.com/devSouvik/devSouvik/master/gif3.gif" alt="Developer coding illustration" />
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 👨‍💻 Men haqimda
+
+- 🧭 **Asosiy loyiham:** [StudentCompass UZ](https://studentcompassuz.vercel.app) — 3D Golografik Kompas, O'zbekiston OTMlar xaritasi, 189 ballik DTM prognozi va ikki botli Telegram PRO tizimi.
+- 🚀 **Yo'nalishim:** Zamonaviy veb-saytlar, React interfeyslar, Node.js serverlar va Telegram botlar yaratish.
+- 🌍 **Manzil:** O'zbekiston
+- 📩 **Bog'lanish:** [@okenteacher](https://t.me/okenteacher)
+
+<br clear="right"/>
+
+---
+
+### 🛠 Texnologiyalar (Tech Stack)
+
+<div align="center">
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=html,css,tailwind,js,ts,react,nextjs,nodejs,redis,vercel,git,github,vscode,figma&perline=7" alt="HTML CSS React JS TS Tailwind Node.js Redis Vercel Git Figma" />
+  </a>
+</div>
+
+<br/>
+
+<div align="center">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" width="44" height="44" title="HTML5" />&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" width="44" height="44" title="CSS3" />&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tailwindcss/tailwindcss-original.svg" width="44" height="44" title="Tailwind CSS" />&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" width="44" height="44" title="JavaScript" />&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" width="44" height="44" title="TypeScript" />&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" width="44" height="44" title="React" />&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" width="44" height="44" title="Node.js" />&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/redis/redis-original.svg" width="44" height="44" title="Redis" />&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/figma/figma-original.svg" width="44" height="44" title="Figma" />&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" width="44" height="44" title="Git" />
+</div>
+
+---
+
+### 🚀 Asosiy Loyihalarim
+
+| Loyiha | Tavsif | Havola |
+| :--- | :--- | :--- |
+| 🧭 **StudentCompass UZ** | 3D Xarita, DTM Ball Prognozi, Blok Testlar & Telegram PRO Bot | [studentcompassuz.vercel.app](https://studentcompassuz.vercel.app) |
+| 🚗 **RentCar.uz** | Avtomobil ijarasi veb-platformasi | [GitHub](https://github.com/komil011/RentCar.uz) |
+| 💰 **BudgetPlanner** | Shaxsiy moliya va byudjet hisoblagich | [GitHub](https://github.com/komil011/BudgetPlanner) |
+| 🤝 **MahallaYordam** | Jamoatchilik yordam platformasi | [GitHub](https://github.com/komil011/MahallaYordam) |
+| 🎓 **EduTech-Kids** | Bolalar uchun interaktiv ta'lim interfeysi | [GitHub](https://github.com/komil011/EduTech-Kids) |
+
+---
+
+### 📊 GitHub Statistika
+
+<div align="center">
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=komil011&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=komil011&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117" />
+</div>
+
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:050811,50:4F46E5,100:38BDF8&height=90&section=footer" width="100%" />
+</div>
