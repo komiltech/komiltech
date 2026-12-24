@@ -61,18 +61,18 @@
 | Loyiha | Tavsif | Havola |
 | :--- | :--- | :--- |
 | 🧭 **StudentCompass UZ** | 3D Xarita, DTM Ball Prognozi, Blok Testlar & Telegram PRO Bot | [studentcompassuz.vercel.app](https://studentcompassuz.vercel.app) |
-| 🚗 **RentCar.uz** | Avtomobil ijarasi veb-platformasi | [GitHub](https://github.com/komil011/RentCar.uz) |
-| 💰 **BudgetPlanner** | Shaxsiy moliya va byudjet hisoblagich | [GitHub](https://github.com/komil011/BudgetPlanner) |
-| 🤝 **MahallaYordam** | Jamoatchilik yordam platformasi | [GitHub](https://github.com/komil011/MahallaYordam) |
-| 🎓 **EduTech-Kids** | Bolalar uchun interaktiv ta'lim interfeysi | [GitHub](https://github.com/komil011/EduTech-Kids) |
+| 🚗 **RentCar.uz** | Avtomobil ijarasi veb-platformasi | [GitHub](https://github.com/komiltech/RentCar.uz) |
+| 💰 **BudgetPlanner** | Shaxsiy moliya va byudjet hisoblagich | [GitHub](https://github.com/komiltech/BudgetPlanner) |
+| 🤝 **MahallaYordam** | Jamoatchilik yordam platformasi | [GitHub](https://github.com/komiltech/MahallaYordam) |
+| 🎓 **EduTech-Kids** | Bolalar uchun interaktiv ta'lim interfeysi | [GitHub](https://github.com/komiltech/EduTech-Kids) |
 
 ---
 
 ### 📊 GitHub Statistika
 
 <div align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=komil011&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=komil011&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=komiltech&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=komiltech&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117" />
 </div>
 
 <div align="center">
