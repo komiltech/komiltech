@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:050811,50:4F46E5,100:38BDF8&height=210&section=header&text=Komil%20%7C%20Web%20Developer&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=StudentCompass%20UZ%20%E2%80%A2%20HTML%20%E2%80%A2%20CSS%20%E2%80%A2%20React%20%E2%80%A2%20Node.js&descAlignY=60" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:050811,50:4F46E5,100:38BDF8&height=210&section=header&text=Komil%20%7C%20Web%20Developer&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=React%20%E2%80%A2%20Node.js%20%E2%80%A2%20Laravel%20%E2%80%A2%20Python%20%E2%80%A2%20C%2B%2B%20%E2%80%A2%20MySQL&descAlignY=60" width="100%" />
 </div>
 
 <p align="center">
@@ -19,7 +19,7 @@
 ### 👨‍💻 Men haqimda
 
 - 🧭 **Asosiy loyiham:** [StudentCompass UZ](https://studentcompassuz.vercel.app) — 3D Golografik Kompas, O'zbekiston OTMlar xaritasi, 189 ballik DTM prognozi va ikki botli Telegram PRO tizimi.
-- 🚀 **Yo'nalishim:** Zamonaviy veb-saytlar, React interfeyslar, Node.js serverlar va Telegram botlar yaratish.
+- 🚀 **Yo'nalishim:** Full-Stack veb-saytlar (`HTML/CSS`, `React`, `Node.js`, `Laravel`), `Python` & `C++` algoritmlari, `MySQL` & `Redis` bazalar hamda Telegram botlar.
 - 🌍 **Manzil:** O'zbekiston
 - 📩 **Bog'lanish:** [@okenteacher](https://t.me/okenteacher)
 
@@ -31,23 +31,27 @@
 
 <div align="center">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=html,css,tailwind,js,ts,react,nextjs,nodejs,redis,vercel,git,github,vscode,figma&perline=7" alt="HTML CSS React JS TS Tailwind Node.js Redis Vercel Git Figma" />
+    <img src="https://skillicons.dev/icons?i=html,css,tailwind,js,ts,react,nextjs,nodejs,laravel,py,cpp,mysql,redis,vercel,git,github,vscode,figma&perline=6" alt="HTML CSS React JS TS Tailwind Node.js Laravel Python C++ MySQL Redis Vercel Git Figma" />
   </a>
 </div>
 
 <br/>
 
 <div align="center">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" width="44" height="44" title="HTML5" />&nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" width="44" height="44" title="CSS3" />&nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tailwindcss/tailwindcss-original.svg" width="44" height="44" title="Tailwind CSS" />&nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" width="44" height="44" title="JavaScript" />&nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" width="44" height="44" title="TypeScript" />&nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" width="44" height="44" title="React" />&nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" width="44" height="44" title="Node.js" />&nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/redis/redis-original.svg" width="44" height="44" title="Redis" />&nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/figma/figma-original.svg" width="44" height="44" title="Figma" />&nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" width="44" height="44" title="Git" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" width="42" height="42" title="HTML5" />&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" width="42" height="42" title="CSS3" />&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tailwindcss/tailwindcss-original.svg" width="42" height="42" title="Tailwind CSS" />&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" width="42" height="42" title="JavaScript" />&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" width="42" height="42" title="TypeScript" />&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" width="42" height="42" title="React" />&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" width="42" height="42" title="Node.js" />&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/laravel/laravel-original.svg" width="42" height="42" title="Laravel" />&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" width="42" height="42" title="Python" />&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cplusplus/cplusplus-original.svg" width="42" height="42" title="C++" />&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" width="42" height="42" title="MySQL" />&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/redis/redis-original.svg" width="42" height="42" title="Redis" />&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/figma/figma-original.svg" width="42" height="42" title="Figma" />&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" width="42" height="42" title="Git" />
 </div>
 
 ---
