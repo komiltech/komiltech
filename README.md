@@ -6,8 +6,8 @@
   <a href="https://studentcompassuz.vercel.app">
     <img src="https://img.shields.io/badge/🌐_Saytim-studentcompassuz.vercel.app-F5C451?style=for-the-badge" />
   </a>
-  <a href="https://t.me/okenteacher">
-    <img src="https://img.shields.io/badge/Telegram-@okenteacher-24A1DE?style=for-the-badge&logo=telegram&logoColor=white" />
+  <a href="https://t.me/itxse">
+    <img src="https://img.shields.io/badge/Telegram-@itxse-24A1DE?style=for-the-badge&logo=telegram&logoColor=white" />
   </a>
   <a href="https://www.instagram.com/studentcompass.uz/">
     <img src="https://img.shields.io/badge/Instagram-@studentcompass.uz-E4405F?style=for-the-badge&logo=instagram&logoColor=white" />
@@ -21,7 +21,7 @@
 - 🧭 **Asosiy loyiham:** [StudentCompass UZ](https://studentcompassuz.vercel.app) — 3D Golografik Kompas, O'zbekiston OTMlar xaritasi, 189 ballik DTM prognozi va ikki botli Telegram PRO tizimi.
 - 🚀 **Yo'nalishim:** Full-Stack veb-saytlar (`HTML/CSS`, `React`, `Node.js`, `Laravel`), `Python` & `C++` algoritmlari, `MySQL` & `Redis` bazalar hamda Telegram botlar.
 - 🌍 **Manzil:** O'zbekiston
-- 📩 **Bog'lanish:** [@okenteacher](https://t.me/okenteacher)
+- 📩 **Bog'lanish:** [@itxse](https://t.me/itxse)
 
 <br clear="right"/>
 
